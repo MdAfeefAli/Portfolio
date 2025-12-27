@@ -19,28 +19,28 @@ const projects = [
     image:   "/images/ai-recruiter3.png",
 
     tags: ["Next.js","Next.js", "JavaScript", "Tailwind CSS", "Supabase", "OpenAI"],
-    github: "https://github.com/Zaki-Mohd/ai-recruiter",
+    github: "https://github.com/MdAfeefAli/ai-recruiter.git",
     live: "https://ai-recruiter-azure.vercel.app/",
   },
   {
-    id: "Code Editor",
-    title: "Z++ Code Editor",
+    id: "MCP-X-Poster",
+    title: "MCP X Poster",
     description:
-      "An AI powered code editor that provides real-time code suggestions, error detection, and debugging assistance.",
-    image:
-    "/images/zplusplus.png",  
+      "A demonstration of Model Context Protocol (MCP) server and client that uses Google Gemini to post tweets (formerly on Twitter, now X) and run dynamic tools." ,
+     image:
+    "/images/mcp4.jpg",  
     tags: ["React","React", "Node.js","Express.js", "Tailwind CSS", "ContextAPI"],
-    github: "https://github.com/Zaki-Mohd/Z_Plus_Plus",
-    live: "https://z-plus-plus.vercel.app/",
+    github: "https://github.com/MdAfeefAli/MCP.git",
+    
   },
   {
-  id: "Saarthi",
-  title: "Saarthi - Smart Document Intelligence Assistant",
+  id: "Stall OS",
+  title: "Stall OS",
   description:
-    "An AI-powered assistant for KMRL that transforms document overload into actionable intelligence with automation, translation, and real-time insights.",
-  image: "/images/saarthi.png",
+    "StallOS is a groundbreaking AI-powered assistant designed for Indian street food vendors. Built with Chaat-GPT, it helps optimize recipes, reduce ingredient waste, and boost daily profits — all through simple voice input. It's not just a helper — it's a smart kitchen partner in their pocket.",
+    image: "/images/s1.png",
   tags: ["LangChain.js", "Google Gemini", "Next.js", "Express.js", "Supabase", "n8n", "Tailwind CSS"],
-  github: "https://github.com/Zaki-Mohd/SIH.git"
+  github: "https://github.com/MdAfeefAli/StallOs.git"
   }
 
 ];

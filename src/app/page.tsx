@@ -6,8 +6,8 @@ import WorkExperience from "@/components/home/work-experience";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Portfolio | Zaki",
-  description: "Created by Zaki Mohd ",
+  title: "Portfolio | Afeef",
+  description: "Created by Afeef  ",
   
 };
 

@@ -33,10 +33,10 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_r317z1s", // your service ID
-        "template_4ednvgm", // your template ID
+        "servicr317z1s", // your service ID
+        "templateednvgm", // your template ID
         formRef.current!,
-        "Uy04bYWkLOXtKPkfY" // your public key
+        "Uy04bYWOXtKPkfY" // your public key
       )
       .then(
         () => {
@@ -92,7 +92,7 @@ const Contact = () => {
                   <h3 className="font-medium">Email</h3>
                   <p className="text-muted-foreground">
                     <a href="mailto:zakimohammad9819@gmail.com" className="hover-underline">
-                      zakimohammad9819@gmail.com
+                      afeefmd330@gmail.com
                     </a>
                   </p>
                 </div>
@@ -105,7 +105,7 @@ const Contact = () => {
                 <div>
                   <h3 className="font-medium">Phone</h3>
                   <p className="text-muted-foreground">
-                    <a href="tel:+916281751198" className="hover-underline">+91 6281751198</a>
+                    <a href="tel:+916281751198" className="hover-underline">+91 8985869880</a>
                   </p>
                 </div>
               </div>

@@ -10,17 +10,17 @@ export default function Footer() {
   const socialLinks = [
     {
       icon: <Github className="h-5 w-5" />,
-      href: "https://github.com/Zaki-Mohd",
+      href: "https://github.com/MdAfeefAli",
       label: "GitHub",
     },
     {
       icon: <Linkedin className="h-5 w-5" />,
-      href: "https://www.linkedin.com/in/mohammad-zaki-502b83240",
+      href: "https://www.linkedin.com/in/md-afeef-29ba6730a/",
       label: "LinkedIn",
     },
     {
       icon: <Twitter className="h-5 w-5" />,
-      href: "https://x.com/Mai_Zaki_hoon",
+      href: "https://x.com/",
       label: "Twitter",
     },
     {
@@ -46,7 +46,7 @@ export default function Footer() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <Link href="/">Zaki</Link>
+            <Link href="/">Afeef</Link>
           </motion.div>
 
           {/* Navigation */}
@@ -92,7 +92,7 @@ export default function Footer() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5 }}
           >
-            <span>© {currentYear} Zaki. Made with</span>
+            <span>© {currentYear} Afeef. Made with</span>
             <motion.div
               animate={{
                 scale: [1, 1.2, 1],

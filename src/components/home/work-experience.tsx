@@ -24,36 +24,17 @@ interface Experience {
 }
 
 const experiences: Experience[] = [
+ 
   {
     id: 1,
-    title: "Teaching Assistant - MERN Stack",
-    company: "Apna College",
-    location: "Remote",
-    period: "May 2025 - October 2025",
-    skills: ["MongoDB", "Express.js", "React.js", "Node.js", "JavaScript"],
-    description:
-      "Assisted students in resolving doubts and provided guidance on projects related to the MERN stack. Developed educational content and resources to enhance learning.",
-  },
-  {
-    id: 2,
-    title: "Technical Content Reviewer",
-    company: "Jainemo Pvt Ltd (Stealth Startup)",
-    location: "Remote",
-    period: "July 2025 - August 2025",
-    skills: ["Operating Systems", "CS Fundamentals", "Technical Writing"],
-    description:
-      "Reviewed technical notes and documentation on Operating Systems. Ensured accuracy and clarity of content for educational purposes.",
-  },
-  {
-    id: 3,
-    title: "Coordinator",
-    company: "Google Developer Groups (GDG) - VNRVJIET",
+    title: "Technical Volunteer",
+    company: "TechVerse - TKRCET",
     location: "Hyderabad, India",
-    period: "October 2024 - Present",
+    period: "October 2023 - December 2024",
     skills: ["AI", "NEXT.js", "GCP", "Cloud", "Agent Development Kit - ADK"],
     description:
-      "Contributed as a Social Media Coordinator and Design Volunteer at GDGC, where I created visual assets, graphic designs, and supported the team in delivering engaging design solutions for events and campaigns.",
-  },
+      "Contributed as a Social Media Coordinator and Design Volunteer at Techverse, where I created visual assets, graphic designs, and supported the team in delivering engaging design solutions for events and campaigns.",
+  }
 ];
 
 export default function WorkExperience() {

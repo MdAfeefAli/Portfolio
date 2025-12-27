@@ -64,7 +64,7 @@ export default function Hero() {
             className="text-4xl md:text-6xl lg:text-7xl font-heading font-bold tracking-tight"
             variants={item}
           >
-            Mohammad Zaki <br className="hidden sm:inline" />
+            Md Afeef Ali<br className="hidden sm:inline" />
             <span className="text-primary relative">
               <span className="absolute -bottom-2 left-0 right-0 h-1 bg-primary/30 rounded-full"></span>
             </span>
@@ -107,7 +107,7 @@ export default function Hero() {
 
           <motion.div className="flex space-x-4 mt-8" variants={item}>
             <motion.a
-              href="https://github.com/Zaki-Mohd"
+              href="https://github.com/MdAfeefAli"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-full bg-background/80 backdrop-blur-sm border shadow-sm hover:bg-muted/80 transition-colors"
@@ -118,7 +118,7 @@ export default function Hero() {
               <span className="sr-only">GitHub</span>
             </motion.a>
             <motion.a
-              href="https://www.linkedin.com/in/mohammad-zaki-502b83240/"
+              href="https://www.linkedin.com/in/md-afeef-29ba6730a/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-full bg-background/80 backdrop-blur-sm border shadow-sm hover:bg-muted/80 transition-colors"
@@ -129,7 +129,7 @@ export default function Hero() {
               <span className="sr-only">LinkedIn</span>
             </motion.a>
             <motion.a
-              href="https://x.com/Mai_Zaki_hoon"
+              href="https://x.com/MdAfeef18"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-full bg-background/80 backdrop-blur-sm border shadow-sm hover:bg-muted/80 transition-colors"
